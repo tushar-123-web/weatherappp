@@ -1,0 +1,46 @@
+* {
+    padding: 0; 
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(220, 202, 179);
+}
+
+.container {
+    border: 2px solid black;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#btn {
+    margin-top: 20px;
+    background-color: rgb(206, 180, 146);
+    width: 82px;
+    height: 36px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#city-name {
+    margin-top: 15px;
+}
+
+#city-time {
+    margin-top: 15px;
+}
+
+#city-temp {
+    margin-top: 15px;
+}
+
+#input {
+    width: 40vh;
+    height: 46px;
+    border-radius: 15px;
+}
